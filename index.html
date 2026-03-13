@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+
+    <!-- Internal Styles -->
+    <style>
+        .btn-purple {
+            background-color: rgb(167, 95, 234);
+            color: white;
+            border: none;
+            padding: 8px;
+            border-radius: 10px;
+
+        }
+    </style>
+    <!-- Boostrap css link -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body class="container-fluid">
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg bg-warning">
+        <div class="container-fluid">
+
+            <a class="navbar-brand" href="#">
+                <img height="70px" width="70px" class="img-thumbnail"
+                    src="data:image/png;base64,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"
+                    alt="">
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <form class="d-flex w-75" role="search">
+                <input class="form-control me-2 w-50" type="search" placeholder="Search" aria-label="Search" />
+                <button class="btn btn-outline-success" type="submit">Search</button>
+            </form>
+
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0 ">
+                    <li class="nav-item">
+                        <a class="nav-link active text-white" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <ul class="navbar-nav  mb-2 mb-lg-0 ">
+                            <a class="nav-link text-white" href="#">About</a>
+                    </li>
+                    <!-- <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Our Services
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item text-white" href="#">JS Classes</a></li>
+                            <li><a class="dropdown-item text-white" href="#">Python Classes</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+
+                        </ul>
+                    </li> -->
+                    <li class="nav-item">
+                        <a class="nav-link  text-white fw-bolder">Contact</a>
+                    </li>
+                </ul>
+
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- Buttons -->
+    <button class="btn btn-success">Join Us</button>
+
+    <button class="btn btn-primary">Join US Now</button>
+
+    <button class="btn btn-dark">Dark Button</button>
+    <button type="button" class="btn btn-danger">SignUp</button>
+    <button class="btn-purple">Login</button>
+
+    <br>
+    <br>
+
+    <!-- Main Div -->
+    <div class="d-flex justify-content-around">
+        <!-- Card One -->
+        <div class="card " style="width: 18rem;">
+            <!-- header -->
+            <div class="card-header">
+                <img src="https://ug.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/58/2435422/1.jpg?4280"
+                    class="card-img-top" alt="...">
+
+            </div>
+
+            <div class="card-body">
+                <h5 class="card-title">Grace Foam 5*6 Duvet Set, 1 Duvet </h5>
+                <p class="card-text text-white">Some quick example text to build on the card title and make up the bulk
+                    of
+                    the card’s content.</p>
+            </div>
+
+        </div>
+
+        <!-- Card Two-->
+        <div class="card " style="width: 18rem;">
+            <!-- header -->
+            <div class="card-header">
+                <img src="https://ug.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/58/2435422/1.jpg?4280"
+                    class="card-img-top" alt="...">
+
+            </div>
+
+            <div class="card-body">
+                <h5 class="card-title">Grace Foam 5*6 Duvet Set, 1 Duvet </h5>
+                <p class="card-text text-white">Some quick example text to build on the card title and make up the bulk
+                    of
+                    the card’s content.</p>
+            </div>
+
+        </div>
+
+        <!-- Card Three -->
+        <div class="card " style="width: 18rem;">
+            <!-- header -->
+            <div class="card-header">
+                <img src="https://ug.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/58/2435422/1.jpg?4280"
+                    class="card-img-top" alt="...">
+
+            </div>
+
+            <div class="card-body">
+                <h5 class="card-title">Grace Foam 5*6 Duvet Set, 1 Duvet </h5>
+                <p class="card-text text-white">Some quick example text to build on the card title and make up the bulk
+                    of
+                    the card’s content.</p>
+            </div>
+
+        </div>
+
+
+    </div>
+
+    <!-- 
+  Table -->
+    <table class="table">
+        <thead>
+            <tr>
+                <th scope="col">#</th>
+                <th scope="col">First</th>
+                <th scope="col">Last</th>
+                <th scope="col">Handle</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th scope="row">1</th>
+                <td>Mark</td>
+                <td>Otto</td>
+                <td>@mdo</td>
+            </tr>
+            <tr>
+                <th scope="row">2</th>
+                <td>Jacob</td>
+                <td>Thornton</td>
+                <td>@fat</td>
+            </tr>
+            <tr>
+                <th scope="row">3</th>
+                <td>John</td>
+                <td>Doe</td>
+                <td>@social</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <form>
+        <div class="mb-3">
+            <label for="exampleInputEmail1" class="form-label">Email address</label>
+            <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+            <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+        </div>
+        <div class="mb-3">
+            <label for="exampleInputPassword1" class="form-label">Password</label>
+            <input type="password" class="form-control" id="exampleInputPassword1">
+        </div>
+        <div class="mb-3 form-check">
+            <input type="checkbox" class="form-check-input" id="exampleCheck1">
+            <label class="form-check-label" for="exampleCheck1">Check me out</label>
+        </div>
+        <button type="submit" class="btn btn-primary">Submit</button>
+    </form>
+
+    <div class="alert alert-primary" role="alert">
+        A simple primary alert—check it out!
+    </div>
+
+    
+    <div class="alert alert-secondary" role="alert">
+        A simple secondary alert—check it out!
+    </div>
+    <div class="alert alert-success" role="alert">
+        A simple success alert—check it out!
+    </div>
+    <div class="alert alert-danger" role="alert">
+        A simple danger alert—check it out!
+    </div>
+    <div class="alert alert-warning" role="alert">
+        A simple warning alert—check it out!
+    </div>
+    <div class="alert alert-info" role="alert">
+        A simple info alert—check it out!
+    </div>
+    <div class="alert alert-light" role="alert">
+        A simple light alert—check it out!
+    </div>
+    <div class="alert alert-dark" role="alert">
+        A simple dark alert—check it out!
+    </div>
+
+
+
+
+    <!-- Boostrap js link -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+</body>
+
+</html>
